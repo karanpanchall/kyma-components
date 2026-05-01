@@ -1,8 +1,8 @@
-# bloom-library
+# Kyma Components &nbsp;κῦμα
 
-> 50 mathematical animations on the same 5×5 dot grid.
+> One grid. Fifty waves. <br>50 mathematical loaders on the same 5×5 dot grid.
 
-A study of how distance metrics, sweeps, parametric curves, cellular automata, masks, and chaos all paint different pictures on the same tiny canvas. Every variant is built from one keyframe (`bloom-pulse`) plus a per-dot timing function — change the math, change the bloom.
+**Kyma** (κῦμα, Greek for *wave*) is a study of how distance metrics, sweeps, parametric curves, cellular automata, masks, and chaos all paint different pictures on the same tiny canvas. Every variant is built from one keyframe (`bloom-pulse`) plus a per-dot timing function — change the math, change the wave.
 
 Inspired by [muload.dev](https://muload.dev) and the AI-loading "flower bloom" pattern. Open-source, no dependencies, vanilla DOM.
 
@@ -158,13 +158,13 @@ Hover the gallery on GitHub — each preview is a self-contained animated SVG (~
 The library has zero dependencies. Drop the `src/` folder into any project and import the engine.
 
 ```html
-<link rel="stylesheet" href="bloom-library/src/styles.css" />
+<link rel="stylesheet" href="kyma-components/src/styles.css" />
 <main class="grid" id="grid"></main>
 <div class="controls">
   <button data-duration="2" class="active">default</button>
 </div>
 <script type="module">
-  import { init } from './bloom-library/src/bloom.js';
+  import { init } from './kyma-components/src/bloom.js';
   init();
 </script>
 ```
@@ -172,8 +172,8 @@ The library has zero dependencies. Drop the `src/` folder into any project and i
 Or run the demo locally:
 
 ```bash
-git clone https://github.com/<you>/bloom-library
-cd bloom-library
+git clone https://github.com/karanpanchall/kyma-components
+cd kyma-components
 python3 -m http.server 8000   # any static server works
 open http://localhost:8000
 ```
@@ -256,7 +256,7 @@ GitHub renders animated SMIL inline, so the gallery on this page plays without a
 ## File structure
 
 ```
-bloom-library/
+kyma-components/
 ├── README.md                  ← you are here
 ├── LICENSE                    ← MIT
 ├── package.json
@@ -275,6 +275,6 @@ bloom-library/
 
 ## License
 
-MIT © 2026 — see [LICENSE](LICENSE).
+MIT © 2026 Kyma contributors — see [LICENSE](LICENSE).
 
 If you use one of these blooms in a UI, a credit / link back is appreciated but not required.

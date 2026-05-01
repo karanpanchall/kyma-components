@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-//  bloom-library — 50 variants of a 5×5 dot-grid bloom
+//  Kyma Components — 50 variants of a 5×5 dot-grid wave
 //
 //  Each variant declares ONE of three engines:
 //    "delay"      — CSS keyframe + per-dot animation-delay (static formula)

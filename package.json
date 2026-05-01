@@ -1,7 +1,7 @@
 {
-  "name": "bloom-library",
+  "name": "kyma-components",
   "version": "0.1.0",
-  "description": "50 mathematical animations on the same 5×5 dot grid — distance metrics, sweeps, parametric curves, cellular automata, masks, chaos.",
+  "description": "κῦμα — 50 wave-based loaders on a 5×5 dot grid. Distance metrics, sweeps, parametric curves, cellular automata, masks, chaos. One grid, fifty waves.",
   "type": "module",
   "main": "src/bloom.js",
   "exports": {
