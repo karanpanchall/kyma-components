@@ -1,0 +1,116 @@
+:root {
+  --bg: #0a0a0c;
+  --card: #151517;
+  --card-hover: #1a1a1d;
+  --border: #2a2a2e;
+  --fg: #f3f3f5;
+  --muted: #888892;
+  --accent: #e4e4e7;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 40px 24px;
+}
+
+header { max-width: 1200px; margin: 0 auto 36px; }
+h1 { font-size: 26px; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.02em; }
+p.lead { color: var(--muted); margin: 0; max-width: 60ch; font-size: 14px; }
+
+.controls {
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+}
+.controls .label { color: var(--muted); font-size: 12px; margin-right: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.controls button {
+  background: transparent; color: var(--fg);
+  border: 1px solid var(--border); padding: 6px 12px;
+  border-radius: 6px; cursor: pointer; font-size: 12px;
+  font-family: inherit;
+}
+.controls button.active { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: background .15s ease, border-color .15s ease;
+}
+.card:hover { background: var(--card-hover); border-color: #353539; }
+
+.card-head { display: flex; flex-direction: column; gap: 4px; }
+.card-title { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+.card-formula {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.card-tag {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-top: 2px;
+}
+
+.card-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 0 8px;
+  min-height: 130px;
+}
+
+.bloom {
+  --bloom-size: 96px;
+  --bloom-color: var(--fg);
+  width: var(--bloom-size);
+  height: var(--bloom-size);
+  color: var(--bloom-color);
+  display: inline-block;
+  position: relative;
+}
+.bloom .grid5 {
+  width: 100%; height: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 10%;
+}
+.bloom .dot {
+  background: currentColor;
+  border-radius: 999px;
+  opacity: 0.18;
+  will-change: opacity;
+}
+.bloom .dot.animated {
+  animation-name: bloom-pulse;
+  animation-duration: var(--bloom-duration, 2s);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bloom .dot { animation: none !important; opacity: .55 !important; }
+}

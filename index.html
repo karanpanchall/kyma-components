@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bloom Library — 5×5 grid math studies</title>
+<link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Bloom Library</h1>
+  <p class="lead">
+    Same 5×5 grid, 50 different math formulas applied to dot timing. Distance metrics produce
+    concentric rings; sweeps produce linear waves; polar formulas produce rotation; tracers
+    follow parametric curves; cellular automata evolve row-by-row; masks animate only silhouette
+    cells; chaos uses random walks and strange attractors; game tracers run snake and Pac-Man
+    along a boustrophedon path. Hover a card to see the formula.
+  </p>
+</header>
+
+<div class="controls">
+  <span class="label">Cycle:</span>
+  <button data-duration="3.2">slow</button>
+  <button data-duration="2" class="active">default</button>
+  <button data-duration="1.4">fast</button>
+  <button data-duration="0.9">rapid</button>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<script type="module">
+  import { init } from './src/bloom.js';
+  init();
+</script>
+
+</body>
+</html>

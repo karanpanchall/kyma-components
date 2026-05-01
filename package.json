@@ -1,0 +1,41 @@
+{
+  "name": "bloom-library",
+  "version": "0.1.0",
+  "description": "50 mathematical animations on the same 5×5 dot grid — distance metrics, sweeps, parametric curves, cellular automata, masks, chaos.",
+  "type": "module",
+  "main": "src/bloom.js",
+  "exports": {
+    ".": "./src/bloom.js",
+    "./variants": "./src/variants.js",
+    "./styles": "./src/styles.css"
+  },
+  "files": [
+    "src/",
+    "previews/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "previews": "node scripts/generate-previews.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "loader",
+    "animation",
+    "bloom",
+    "spinner",
+    "ai-loading",
+    "svg",
+    "css-animation",
+    "5x5",
+    "grid",
+    "math",
+    "parametric",
+    "cellular-automata",
+    "no-dependencies"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
